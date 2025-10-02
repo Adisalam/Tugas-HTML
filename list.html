@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Unordered List</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #f0f9f4;
+            min-height: 100vh;
+            padding: 2rem;
+            line-height: 1.8;
+            color: #1f2937;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #10b981;
+            color: white;
+            padding: 1.5rem 2rem;
+            border-bottom: 3px solid #059669;
+        }
+
+        .header h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        .list-container {
+            padding: 1.5rem 2rem;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 1rem;
+            padding: 1.25rem;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 8px;
+            border-left: 4px solid #d1d5db;
+            font-size: 1.1rem;
+            color: #374151;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        li:nth-child(odd) {
+            background: rgba(236, 253, 245, 0.8);
+        }
+
+        li:nth-child(even) {
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+                align-items: flex-start;
+            }
+            
+            .header {
+                padding: 1.25rem 1.5rem;
+            }
+            
+            .header h2 {
+                font-size: 1.25rem;
+            }
+            
+            .list-container {
+                padding: 1.25rem 1.5rem;
+            }
+            
+            li {
+                padding: 1rem;
+                margin-bottom: 0.75rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>List Minuman</h2>
+        </div>
+        
+        <div class="list-container">
+            <ul>
+                <li>Coffee</li>
+                <li>Tea</li>
+                <li>Milk</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
